@@ -1,0 +1,56 @@
+# Environment variables and sensitive secrets
+.env
+.env.local
+.env.*.local
+
+# Python Virtual Environments
+venv/
+backend/venv/
+ENV/
+env/
+.venv/
+
+# Python cache & compiler files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend dependencies
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Machine Learning Raw Data & Model Binaries (preserve directories with .gitkeep)
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+ml/models/*
+!ml/models/.gitkeep
+
+# Operating System & IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+clinical_doc_dev.db
+
+# Docker volumes
+docker-data/

@@ -1,0 +1,275 @@
+{
+  "model_name": "Combined Word & Char TF-IDF + Logistic Regression",
+  "test_sample_count": 424,
+  "num_classes": 12,
+  "metrics": {
+    "accuracy": 0.7901,
+    "macro_precision": 0.8037,
+    "macro_recall": 0.779,
+    "macro_f1": 0.7862,
+    "weighted_precision": 0.8086,
+    "weighted_recall": 0.7901,
+    "weighted_f1": 0.7952
+  },
+  "per_class_metrics": {
+    "Cardiovascular / Pulmonary": {
+      "precision": 0.8429,
+      "recall": 0.7973,
+      "f1_score": 0.8194,
+      "support": 74
+    },
+    "ENT / Otolaryngology": {
+      "precision": 0.8667,
+      "recall": 0.7222,
+      "f1_score": 0.7879,
+      "support": 18
+    },
+    "Gastroenterology": {
+      "precision": 0.8333,
+      "recall": 0.814,
+      "f1_score": 0.8235,
+      "support": 43
+    },
+    "General Medicine": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1_score": 0.6667,
+      "support": 60
+    },
+    "Hematology / Oncology": {
+      "precision": 0.6154,
+      "recall": 0.5333,
+      "f1_score": 0.5714,
+      "support": 15
+    },
+    "Nephrology": {
+      "precision": 0.7857,
+      "recall": 0.8462,
+      "f1_score": 0.8148,
+      "support": 13
+    },
+    "Neurology": {
+      "precision": 0.8571,
+      "recall": 0.8571,
+      "f1_score": 0.8571,
+      "support": 56
+    },
+    "Obstetrics / Gynecology": {
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1_score": 0.9231,
+      "support": 28
+    },
+    "Ophthalmology": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 16
+    },
+    "Orthopedics": {
+      "precision": 0.8846,
+      "recall": 0.807,
+      "f1_score": 0.844,
+      "support": 57
+    },
+    "Surgery": {
+      "precision": 0.4643,
+      "recall": 0.6842,
+      "f1_score": 0.5532,
+      "support": 19
+    },
+    "Urology": {
+      "precision": 0.8947,
+      "recall": 0.68,
+      "f1_score": 0.7727,
+      "support": 25
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Cardiovascular / Pulmonary",
+      "ENT / Otolaryngology",
+      "Gastroenterology",
+      "General Medicine",
+      "Hematology / Oncology",
+      "Nephrology",
+      "Neurology",
+      "Obstetrics / Gynecology",
+      "Ophthalmology",
+      "Orthopedics",
+      "Surgery",
+      "Urology"
+    ],
+    "matrix": [
+      [
+        59,
+        1,
+        0,
+        10,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        13,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        35,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        4,
+        0,
+        5,
+        45,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        48,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        6,
+        0,
+        0,
+        4,
+        0,
+        0,
+        46,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        13,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        17
+      ]
+    ]
+  },
+  "classification_report_text": "                            precision    recall  f1-score   support\n\nCardiovascular / Pulmonary       0.84      0.80      0.82        74\n      ENT / Otolaryngology       0.87      0.72      0.79        18\n          Gastroenterology       0.83      0.81      0.82        43\n          General Medicine       0.60      0.75      0.67        60\n     Hematology / Oncology       0.62      0.53      0.57        15\n                Nephrology       0.79      0.85      0.81        13\n                 Neurology       0.86      0.86      0.86        56\n   Obstetrics / Gynecology       1.00      0.86      0.92        28\n             Ophthalmology       1.00      1.00      1.00        16\n               Orthopedics       0.88      0.81      0.84        57\n                   Surgery       0.46      0.68      0.55        19\n                   Urology       0.89      0.68      0.77        25\n\n                  accuracy                           0.79       424\n                 macro avg       0.80      0.78      0.79       424\n              weighted avg       0.81      0.79      0.80       424\n"
+}

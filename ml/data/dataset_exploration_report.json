@@ -1,0 +1,214 @@
+{
+  "dataset_path": "D:\\AI-Powered Clinical Documentation & Medical Coding Assistance System\\ml\\data\\raw\\mtsamples.csv",
+  "total_rows": 4999,
+  "columns": [
+    "description",
+    "medical_specialty",
+    "sample_name",
+    "transcription",
+    "keywords"
+  ],
+  "missing_counts": {
+    "description": 0,
+    "medical_specialty": 0,
+    "sample_name": 0,
+    "transcription": 33,
+    "keywords": 1068
+  },
+  "missing_percentages": {
+    "description": 0.0,
+    "medical_specialty": 0.0,
+    "sample_name": 0.0,
+    "transcription": 0.66,
+    "keywords": 21.36
+  },
+  "exact_duplicates": 0,
+  "transcription_duplicates": 2609,
+  "unique_specialties_count": 40,
+  "class_imbalance_ratio_max_to_min": 183.83,
+  "text_length_metrics": {
+    "valid_transcription_count": 4966,
+    "char_length": {
+      "min": 11,
+      "p25": 1608.0,
+      "median": 2667.0,
+      "mean": 3052.3,
+      "p75": 4011.0,
+      "p95": 6676.0,
+      "max": 18425,
+      "std": 1994.1
+    },
+    "word_count": {
+      "min": 1,
+      "p25": 241.0,
+      "median": 398.0,
+      "mean": 465.4,
+      "p75": 615.0,
+      "p95": 1035.0,
+      "max": 3029,
+      "std": 316.4
+    }
+  },
+  "specialties_distribution": {
+    "Surgery": {
+      "count": 1103,
+      "percentage": 22.06
+    },
+    "Consult - History and Phy.": {
+      "count": 516,
+      "percentage": 10.32
+    },
+    "Cardiovascular / Pulmonary": {
+      "count": 372,
+      "percentage": 7.44
+    },
+    "Orthopedic": {
+      "count": 355,
+      "percentage": 7.1
+    },
+    "Radiology": {
+      "count": 273,
+      "percentage": 5.46
+    },
+    "General Medicine": {
+      "count": 259,
+      "percentage": 5.18
+    },
+    "Gastroenterology": {
+      "count": 230,
+      "percentage": 4.6
+    },
+    "Neurology": {
+      "count": 223,
+      "percentage": 4.46
+    },
+    "SOAP / Chart / Progress Notes": {
+      "count": 166,
+      "percentage": 3.32
+    },
+    "Obstetrics / Gynecology": {
+      "count": 160,
+      "percentage": 3.2
+    },
+    "Urology": {
+      "count": 158,
+      "percentage": 3.16
+    },
+    "Discharge Summary": {
+      "count": 108,
+      "percentage": 2.16
+    },
+    "ENT - Otolaryngology": {
+      "count": 98,
+      "percentage": 1.96
+    },
+    "Neurosurgery": {
+      "count": 94,
+      "percentage": 1.88
+    },
+    "Hematology - Oncology": {
+      "count": 90,
+      "percentage": 1.8
+    },
+    "Ophthalmology": {
+      "count": 83,
+      "percentage": 1.66
+    },
+    "Nephrology": {
+      "count": 81,
+      "percentage": 1.62
+    },
+    "Emergency Room Reports": {
+      "count": 75,
+      "percentage": 1.5
+    },
+    "Pediatrics - Neonatal": {
+      "count": 70,
+      "percentage": 1.4
+    },
+    "Pain Management": {
+      "count": 62,
+      "percentage": 1.24
+    },
+    "Psychiatry / Psychology": {
+      "count": 53,
+      "percentage": 1.06
+    },
+    "Office Notes": {
+      "count": 51,
+      "percentage": 1.02
+    },
+    "Podiatry": {
+      "count": 47,
+      "percentage": 0.94
+    },
+    "Dermatology": {
+      "count": 29,
+      "percentage": 0.58
+    },
+    "Dentistry": {
+      "count": 27,
+      "percentage": 0.54
+    },
+    "Cosmetic / Plastic Surgery": {
+      "count": 27,
+      "percentage": 0.54
+    },
+    "Letters": {
+      "count": 23,
+      "percentage": 0.46
+    },
+    "Physical Medicine - Rehab": {
+      "count": 21,
+      "percentage": 0.42
+    },
+    "Sleep Medicine": {
+      "count": 20,
+      "percentage": 0.4
+    },
+    "Endocrinology": {
+      "count": 19,
+      "percentage": 0.38
+    },
+    "Bariatrics": {
+      "count": 18,
+      "percentage": 0.36
+    },
+    "IME-QME-Work Comp etc.": {
+      "count": 16,
+      "percentage": 0.32
+    },
+    "Chiropractic": {
+      "count": 14,
+      "percentage": 0.28
+    },
+    "Rheumatology": {
+      "count": 10,
+      "percentage": 0.2
+    },
+    "Diets and Nutritions": {
+      "count": 10,
+      "percentage": 0.2
+    },
+    "Speech - Language": {
+      "count": 9,
+      "percentage": 0.18
+    },
+    "Lab Medicine - Pathology": {
+      "count": 8,
+      "percentage": 0.16
+    },
+    "Autopsy": {
+      "count": 8,
+      "percentage": 0.16
+    },
+    "Allergy / Immunology": {
+      "count": 7,
+      "percentage": 0.14
+    },
+    "Hospice - Palliative Care": {
+      "count": 6,
+      "percentage": 0.12
+    }
+  }
+}
